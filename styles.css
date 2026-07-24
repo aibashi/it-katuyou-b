@@ -1,0 +1,342 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #222;
+  background: #f6f2ec;
+  font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  line-height: 1.7;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid rgba(40, 34, 28, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  min-height: 68px;
+}
+
+.brand {
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 18px;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.nav-links a {
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  border-bottom-color: #bb6b3d;
+}
+
+main {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.section-page {
+  min-height: calc(100vh - 68px);
+  padding: 72px 0;
+  scroll-margin-top: 78px;
+}
+
+.book-page {
+  border-bottom: 1px solid rgba(40, 34, 28, 0.12);
+}
+
+.top-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1.1fr);
+  align-items: center;
+  gap: 40px;
+}
+
+.cover-card,
+.profile-card,
+.panel,
+.strength-card,
+.report-card,
+.logo-card,
+.image-note,
+.next-card,
+.question-card {
+  background: #fffdf9;
+  border: 1px solid rgba(40, 34, 28, 0.14);
+  border-radius: 8px;
+  box-shadow: 0 14px 35px rgba(46, 38, 30, 0.08);
+}
+
+.cover-card {
+  display: grid;
+  place-items: center;
+  min-height: 420px;
+  padding: 40px;
+  color: #fff;
+  background:
+    linear-gradient(rgba(35, 30, 26, 0.42), rgba(35, 30, 26, 0.42)),
+    url("top%20(1).jpg") center / cover;
+}
+
+.cover-card h1,
+.page-title h1,
+.campus-hero h1,
+.report-card h1,
+.next-card h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 4.5rem);
+  line-height: 1.18;
+  letter-spacing: 0;
+}
+
+.question-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.question-card {
+  padding: 22px;
+}
+
+.question-card span,
+.label {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #bb6b3d;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.question-card p {
+  margin: 0 0 12px;
+  font-weight: 700;
+}
+
+.thought {
+  display: block;
+  color: #5f6f52;
+  font-size: 1.05rem;
+}
+
+.page-title {
+  margin-bottom: 32px;
+}
+
+.profile-layout,
+.activity-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1.1fr);
+  gap: 32px;
+  align-items: stretch;
+}
+
+.photo-box {
+  display: grid;
+  place-items: center;
+  min-height: 420px;
+  color: #fff;
+  font-size: 1.35rem;
+  font-weight: 800;
+  background:
+    linear-gradient(rgba(35, 30, 26, 0.2), rgba(35, 30, 26, 0.2)),
+    url("自己紹介.jpg") center / cover;
+  border-radius: 8px;
+}
+
+.profile-card {
+  padding: 32px;
+}
+
+.profile-card h2 {
+  margin: 0 0 24px;
+  font-size: 1.7rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.info-item {
+  padding: 18px;
+  background: #f6f2ec;
+  border-radius: 8px;
+}
+
+.info-item strong,
+.strength-card strong {
+  display: block;
+  font-size: 1.1rem;
+}
+
+.info-item p {
+  margin: 6px 0 0;
+}
+
+.campus-hero {
+  display: grid;
+  align-items: end;
+  min-height: 360px;
+  margin-bottom: 28px;
+  padding: 34px;
+  color: #fff;
+  background:
+    linear-gradient(rgba(31, 38, 32, 0.28), rgba(31, 38, 32, 0.46)),
+    url("大学での取り組み.jpg") center / cover;
+  border-radius: 8px;
+}
+
+.two-panels,
+.strength-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.panel,
+.strength-card,
+.report-card,
+.next-card {
+  padding: 28px;
+}
+
+.panel h2 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.strength-layout {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.strength-card {
+  min-height: 160px;
+  display: grid;
+  align-items: end;
+  background:
+    linear-gradient(rgba(255, 253, 249, 0.86), rgba(255, 253, 249, 0.86)),
+    url("実績報告%20(1).jpg") center / cover;
+}
+
+.report-card {
+  display: grid;
+  align-content: end;
+  min-height: 460px;
+  color: #fff;
+  background:
+    linear-gradient(rgba(35, 30, 26, 0.32), rgba(35, 30, 26, 0.58)),
+    url("活動報告1.jpg") center / cover;
+}
+
+.side-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.logo-card,
+.image-note {
+  display: grid;
+  place-items: center;
+  min-height: 130px;
+  padding: 24px;
+  text-align: center;
+}
+
+.image-note {
+  color: #fff;
+  font-weight: 800;
+  background:
+    linear-gradient(rgba(46, 38, 30, 0.38), rgba(46, 38, 30, 0.52)),
+    url("活動報告2.jpg") center / cover;
+}
+
+.next-card {
+  display: grid;
+  align-content: center;
+  min-height: 520px;
+  color: #fff;
+  background:
+    linear-gradient(rgba(35, 30, 26, 0.32), rgba(35, 30, 26, 0.58)),
+    url("活動報告2.jpg") center / cover;
+}
+
+.next-card h2 {
+  margin: 18px 0 0;
+  font-size: clamp(1.2rem, 2.5vw, 2rem);
+}
+
+@media (max-width: 760px) {
+  .nav {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 14px 0;
+  }
+
+  .nav-links {
+    justify-content: flex-start;
+  }
+
+  .section-page {
+    padding: 48px 0;
+  }
+
+  .top-layout,
+  .profile-layout,
+  .activity-layout,
+  .two-panels,
+  .strength-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cover-card,
+  .photo-box,
+  .report-card,
+  .next-card {
+    min-height: 340px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
