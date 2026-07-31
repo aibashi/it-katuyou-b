@@ -8,8 +8,8 @@ html {
 
 body {
   margin: 0;
-  color: #222;
-  background: #f6f2ec;
+  color: #12324a;
+  background: linear-gradient(180deg, #ffffff 0%, #ffffff 54%, #f5fbff 100%);
   font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
   line-height: 1.7;
 }
@@ -28,8 +28,8 @@ a {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(255, 255, 255, 0.92);
-  border-bottom: 1px solid rgba(40, 34, 28, 0.12);
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid rgba(7, 55, 92, 0.18);
   backdrop-filter: blur(10px);
 }
 
@@ -39,12 +39,13 @@ a {
   justify-content: space-between;
   gap: 24px;
   width: min(1120px, calc(100% - 32px));
-  margin: 0 auto;
   min-height: 68px;
+  margin: 0 auto;
 }
 
 .brand {
-  font-size: 1.2rem;
+  color: #07375c;
+  font-size: 1.16rem;
   font-weight: 800;
   letter-spacing: 0;
 }
@@ -53,8 +54,8 @@ a {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 8px 18px;
-  font-size: 0.92rem;
+  gap: 8px 16px;
+  font-size: 0.9rem;
   font-weight: 700;
 }
 
@@ -65,7 +66,7 @@ a {
 
 .nav-links a:hover,
 .nav-links a:focus-visible {
-  border-bottom-color: #bb6b3d;
+  border-bottom-color: #fff0a6;
 }
 
 main {
@@ -80,50 +81,36 @@ main {
 }
 
 .book-page {
-  border-bottom: 1px solid rgba(40, 34, 28, 0.12);
+  border-bottom: 1px solid rgba(7, 55, 92, 0.14);
 }
 
 .top-layout {
   display: grid;
-  grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1.1fr);
+  grid-template-columns: minmax(260px, 0.85fr) minmax(320px, 1.15fr);
   align-items: center;
-  gap: 40px;
+  gap: 42px;
 }
 
-.cover-card,
-.profile-card,
-.panel,
-.strength-card,
-.report-card,
-.logo-card,
-.image-note,
-.next-card,
-.question-card {
-  background: #fffdf9;
-  border: 1px solid rgba(40, 34, 28, 0.14);
-  border-radius: 8px;
-  box-shadow: 0 14px 35px rgba(46, 38, 30, 0.08);
+.hero-title,
+.section-title {
+  margin: 0 0 32px;
+  color: #07375c;
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  line-height: 1.2;
+  letter-spacing: 0;
 }
 
-.cover-card {
-  display: grid;
-  place-items: center;
-  min-height: 420px;
-  padding: 40px;
-  color: #fff;
-  background:
-    linear-gradient(rgba(35, 30, 26, 0.42), rgba(35, 30, 26, 0.42)),
-    url("top%20(1).jpg") center / cover;
+.hero-title {
+  max-width: 11em;
+  margin-bottom: 0;
 }
 
-.cover-card h1,
-.page-title h1,
-.campus-hero h1,
-.report-card h1,
-.next-card h1 {
-  margin: 0;
-  font-size: clamp(2rem, 4vw, 4.5rem);
-  line-height: 1.18;
+.section-subtitle {
+  margin: -18px 0 28px;
+  color: #31556c;
+  font-size: clamp(1.1rem, 2.2vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.5;
   letter-spacing: 0;
 }
 
@@ -132,141 +119,331 @@ main {
   gap: 18px;
 }
 
+.profile-card,
+.panel,
+.strength-card,
+.profile-summary,
+.detail-card,
 .question-card {
+  background: #ffffff;
+  border: 1px solid rgba(7, 55, 92, 0.18);
+  border-radius: 8px;
+  box-shadow: 0 14px 32px rgba(7, 55, 92, 0.09);
+}
+
+.question-card {
+  min-height: 150px;
+  display: grid;
+  align-content: center;
   padding: 22px;
 }
 
-.question-card span,
-.label {
+.question-card span {
   display: inline-block;
   margin-bottom: 8px;
-  color: #bb6b3d;
-  font-size: 0.78rem;
+  color: #0a6fa4;
+  font-size: 0.82rem;
   font-weight: 800;
   letter-spacing: 0;
-  text-transform: uppercase;
+}
+
+.question-card h2 {
+  margin: 0 0 8px;
+  color: #07375c;
+  font-size: 1.45rem;
+  line-height: 1.35;
 }
 
 .question-card p {
-  margin: 0 0 12px;
+  margin: 10px 0 0;
   font-weight: 700;
 }
 
 .thought {
   display: block;
-  color: #5f6f52;
+  color: #07375c;
   font-size: 1.05rem;
+  line-height: 1.5;
 }
 
-.page-title {
-  margin-bottom: 32px;
-}
-
-.profile-layout,
-.activity-layout {
+.profile-layout {
   display: grid;
-  grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1.1fr);
+  grid-template-columns: 1fr;
   gap: 32px;
-  align-items: stretch;
+  align-items: start;
 }
 
-.photo-box {
+.profile-summary,
+.profile-card,
+.panel,
+.detail-card {
+  padding: 28px;
+}
+
+.profile-summary h2,
+.profile-card h2,
+.panel h2,
+.detail-card h2,
+.detail-card h3 {
+  margin: 0 0 12px;
+  color: #07375c;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.timeline {
+  position: relative;
   display: grid;
-  place-items: center;
-  min-height: 420px;
-  color: #fff;
-  font-size: 1.35rem;
-  font-weight: 800;
-  background:
-    linear-gradient(rgba(35, 30, 26, 0.2), rgba(35, 30, 26, 0.2)),
-    url("自己紹介.jpg") center / cover;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  padding: 8px 0 0 34px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  bottom: 18px;
+  left: 10px;
+  width: 3px;
+  background: linear-gradient(180deg, #0b4f7a, #7ecce0, #fff0a6);
+  border-radius: 999px;
+}
+
+.timeline-item {
+  position: relative;
+  min-width: 0;
+  padding: 20px 22px;
+  background: #f8fcff;
+  border: 1px solid rgba(7, 55, 92, 0.16);
   border-radius: 8px;
 }
 
-.profile-card {
-  padding: 32px;
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: -32px;
+  width: 15px;
+  height: 15px;
+  background: #0b4f7a;
+  border: 4px solid #fff0a6;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #ffffff;
 }
 
-.profile-card h2 {
-  margin: 0 0 24px;
-  font-size: 1.7rem;
+.timeline-period {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #0b4f7a;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.timeline-item h3 {
+  margin: 0 0 8px;
+  color: #07375c;
+  font-size: 1.05rem;
+}
+
+.timeline-item ul {
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+.timeline-item li + li {
+  margin-top: 6px;
+}
+
+.timeline-item p,
+.panel p,
+.detail-card p,
+.strength-card p,
+.info-item p {
+  margin: 0;
+}
+
+.profile-media {
+  display: grid;
+  width: min(220px, 100%);
+  gap: 14px;
+}
+
+.profile-photo-small {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  margin: 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(7, 55, 92, 0.18);
+  border-radius: 8px;
+  box-shadow: 0 10px 24px rgba(7, 55, 92, 0.1);
+}
+
+.profile-photo-small img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.profile-university-logo {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 74px;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(7, 55, 92, 0.18);
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(7, 55, 92, 0.08);
+}
+
+.profile-university-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.profile-main {
+  display: grid;
+  grid-template-columns: minmax(160px, 220px) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.profile-text {
+  min-width: 0;
 }
 
 .info-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  gap: 14px;
 }
 
 .info-item {
-  padding: 18px;
-  background: #f6f2ec;
+  min-height: 104px;
+  padding: 16px;
+  background: #eaf8fb;
+  border: 1px solid rgba(7, 55, 92, 0.12);
   border-radius: 8px;
 }
 
 .info-item strong,
 .strength-card strong {
   display: block;
+  color: #07375c;
   font-size: 1.1rem;
+  line-height: 1.4;
 }
 
 .info-item p {
-  margin: 6px 0 0;
+  margin-top: 6px;
 }
 
-.campus-hero {
+.info-item-visual {
+  grid-column: 1 / -1;
+  min-height: 0;
+  padding: 20px;
+  overflow: hidden;
+  background: #f8fcff;
+  border: 2px solid #0b4f7a;
+}
+
+.hobby-card-grid {
   display: grid;
-  align-items: end;
-  min-height: 360px;
-  margin-bottom: 28px;
-  padding: 34px;
-  color: #fff;
-  background:
-    linear-gradient(rgba(31, 38, 32, 0.28), rgba(31, 38, 32, 0.46)),
-    url("大学での取り組み.jpg") center / cover;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.hobby-card {
+  min-width: 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(7, 55, 92, 0.18);
   border-radius: 8px;
+  box-shadow: 0 5px 14px rgba(7, 55, 92, 0.08);
+}
+
+.hobby-illustration {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #ffffff;
+  border-bottom: 1px solid rgba(7, 55, 92, 0.14);
+}
+
+.hobby-card p {
+  display: grid;
+  place-items: center;
+  min-height: 62px;
+  padding: 10px 8px;
+  color: #07375c;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: center;
 }
 
 .two-panels,
-.strength-layout {
+.strength-layout,
+.report-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
 }
 
-.panel,
-.strength-card,
-.report-card,
-.next-card {
-  padding: 28px;
-}
-
-.panel h2 {
-  margin: 0;
-  font-size: 1.6rem;
+.two-panels {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .strength-layout {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.strength-card {
-  min-height: 160px;
-  display: grid;
-  align-items: end;
-  background:
-    linear-gradient(rgba(255, 253, 249, 0.86), rgba(255, 253, 249, 0.86)),
-    url("実績報告%20(1).jpg") center / cover;
+.report-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.report-card {
+.future-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.panel,
+.strength-card,
+.detail-card {
+  min-width: 0;
+}
+
+.strength-card {
+  min-height: 232px;
   display: grid;
-  align-content: end;
-  min-height: 460px;
-  color: #fff;
-  background:
-    linear-gradient(rgba(35, 30, 26, 0.32), rgba(35, 30, 26, 0.58)),
-    url("活動報告1.jpg") center / cover;
+  align-content: start;
+  gap: 12px;
+  padding: 26px;
+  background: #ffffff;
+  border-color: rgba(7, 55, 92, 0.18);
+  box-shadow: 0 12px 28px rgba(7, 55, 92, 0.08);
+}
+
+.panel {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  min-height: 210px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fcff 100%);
+}
+
+.text-link {
+  width: fit-content;
+  margin-top: 4px;
+  color: #07375c;
+  font-weight: 800;
+  border-bottom: 2px solid #fff0a6;
 }
 
 .side-stack {
@@ -274,36 +451,14 @@ main {
   gap: 18px;
 }
 
-.logo-card,
-.image-note {
-  display: grid;
-  place-items: center;
-  min-height: 130px;
-  padding: 24px;
-  text-align: center;
+.detail-card {
+  color: #12324a;
 }
 
-.image-note {
-  color: #fff;
-  font-weight: 800;
-  background:
-    linear-gradient(rgba(46, 38, 30, 0.38), rgba(46, 38, 30, 0.52)),
-    url("活動報告2.jpg") center / cover;
-}
-
-.next-card {
-  display: grid;
-  align-content: center;
-  min-height: 520px;
-  color: #fff;
-  background:
-    linear-gradient(rgba(35, 30, 26, 0.32), rgba(35, 30, 26, 0.58)),
-    url("活動報告2.jpg") center / cover;
-}
-
-.next-card h2 {
-  margin: 18px 0 0;
-  font-size: clamp(1.2rem, 2.5vw, 2rem);
+@media (max-width: 980px) {
+  .future-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 760px) {
@@ -315,28 +470,60 @@ main {
 
   .nav-links {
     justify-content: flex-start;
+    gap: 6px 12px;
+    font-size: 0.86rem;
   }
 
   .section-page {
+    min-height: auto;
     padding: 48px 0;
   }
 
   .top-layout,
   .profile-layout,
-  .activity-layout,
+  .profile-main,
   .two-panels,
-  .strength-layout {
+  .strength-layout,
+  .report-grid,
+  .timeline {
     grid-template-columns: 1fr;
   }
 
-  .cover-card,
-  .photo-box,
-  .report-card,
-  .next-card {
-    min-height: 340px;
+  .hero-title,
+  .section-title {
+    margin-bottom: 24px;
+    font-size: clamp(1.75rem, 8vw, 2.25rem);
+  }
+
+  .hero-title {
+    margin-bottom: 0;
+  }
+
+  .question-card,
+  .profile-summary,
+  .profile-card,
+  .panel,
+  .detail-card,
+  .strength-card {
+    padding: 22px;
   }
 
   .info-grid {
     grid-template-columns: 1fr;
   }
+
+  .info-item-visual {
+    padding: 16px;
+  }
+
+  .hobby-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hobby-card:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 6px);
+    justify-self: center;
+  }
+
 }
